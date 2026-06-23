@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+chromadb>=0.4.22
+langchain
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-mistralai
+mistralai>=1.0.0
+pypdf
+python-multipart
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+requests
